@@ -1,4 +1,17 @@
+<div align="center">
+  <h1> 🎲
+  <div>
+    <h5>
+      👋 Hi, I’m Flávia <br>
+      &nbsp;&nbsp;&nbsp;&nbsp;I’mma Data Scientist
+    </h5>
+  </div>
+  </h1>
+</div>
+
+
 - 👋 Hi, I’m Flávia
+- :mortar_board: Studying Computer Science at Unit
 - 🌱 I’mma Data Scientist, turning data into money (and not even to me ;) )
 
 ## I've already used ...
