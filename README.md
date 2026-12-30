@@ -9,8 +9,6 @@
   </h1>
 </div>
 
-
-- 👋 Hi, I’m Flávia
 - :mortar_board: Studying Computer Science at Unit
 - 🌱 I’mma Data Scientist, turning data into money (and not even to me ;) )
 
@@ -63,10 +61,13 @@
 
 ## 🤓 My Stats
 
-[![Flavia GitHub stats](https://github-readme-stats.vercel.app/api?username=Flavia-20&theme=github_light)](https://github.com/Flavia-20#gh-light-mode-only)
-[![Flavia GitHub stats](https://github-readme-stats.vercel.app/api?username=Flavia-20&theme=github_dark)](https://github.com/Flavia-20#gh-dark-mode-only)
+[![Flavia's GitHub stats](https://github-readme-stats.vercel.app/api?username=Flavia-20&show_icons=true&rank_icon=github&theme=github_light)](https://github.com/Flavia-20#gh-light-mode-only)
+[![Flavia's GitHub stats](https://github-readme-stats.vercel.app/api?username=Flavia-20a&show_icons=true&rank_icon=github&theme=github_dark)](https://github.com/Flavia-20#gh-dark-mode-only)
+
+
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Flavia-20&layout=compact&langs_count=8&theme=github_light)](https://github.com/Flavia-20#gh-light-mode-only)
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Flavia-20&layout=compact&langs_count=8&theme=github_dark)](https://github.com/Flavia-20#gh-dark-mode-only)
+
 ![Top Languages](https://github-readme-streak-stats.herokuapp.com/?user=Flavia-20&theme=onedark)
 
 ## 💻 Commits 
